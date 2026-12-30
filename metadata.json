@@ -1,0 +1,6 @@
+{
+  "name": "Vexia Entertainment — Portal Induk",
+  "description": "Portal resmi perusahaan induk Vexia Entertainment (vexia.my.id) yang menaungi proyek kreatif, komunitas, dan teknologi beserta direktori portal agensi MyVex, V-Core, dan VMa.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
